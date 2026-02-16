@@ -1,0 +1,6 @@
+# No external libraries required
+
+flask
+flask-cors
+pandas
+scikit-learn
